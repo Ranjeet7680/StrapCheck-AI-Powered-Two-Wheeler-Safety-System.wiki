@@ -1,6 +1,6 @@
-# 2-Minute Demo Video Script & 16:9 Storyboard
+# 2-Minute Demo Video Script, Remotion Pipeline & Deliverables
 
-> **Note:** This is the production script and storyboard for recording the 2-minute StrapCheck AI hackathon presentation using **OBS Studio** and **CapCut**; an actual video has not yet been recorded. Label simulated AI and ESP32 IoT functionality clearly as prototype demonstrations during capture.
+> **Automated Remotion + Playwright + FFmpeg Production:** The `video-production/` module captures the live running StrapCheck AI application, synthesizes timed Edge-TTS narration and royalty-free ambient music, and renders `StrapCheck_AI_Demo_1080p.mp4` (`120s`), `StrapCheck_AI_Trailer_30sec.mp4` (`30s`), `StrapCheck_AI_Thumbnail.png`, `Voiceover.mp3`, and `Subtitles.srt` (published in [GitHub Releases `v1.1.0`](https://github.com/Ranjeet7680/StrapCheck-AI-Powered-Two-Wheeler-Safety-System/releases/tag/v1.1.0)). Simulated AI and ESP32 IoT telemetry are explicitly labelled as prototype demonstrations.
 
 ![Video Thumbnail Concept](assets/gallery/00_strapcheck_header_banner.jpg)
 
