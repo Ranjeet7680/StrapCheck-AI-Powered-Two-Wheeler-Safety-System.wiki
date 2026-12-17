@@ -8,4 +8,5 @@
 - [📊 Charts & Benchmark Data](Charts-and-Benchmark-Data)
 - [🖼️ Visual Gallery (22 Plates)](Visual-Gallery)
 - [📄 Research Paper](Research-Paper)
+- [🎬 2-Min Demo Video Script](Demo-Video-Script)
 - [🚀 Deployment & Testing](Deployment-and-Testing)

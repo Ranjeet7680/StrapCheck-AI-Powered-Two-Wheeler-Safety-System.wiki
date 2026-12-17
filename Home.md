@@ -18,6 +18,7 @@
 | [Charts & Benchmark Data](Charts-and-Benchmark-Data) | Matplotlib pie charts, bar charts, confusion matrix, telemetry plot & CSV/JSON datasets |
 | [Visual Gallery](Visual-Gallery) | 22 high-resolution UI/UX, hardware, educational & architecture visual plates |
 | [Research Paper](Research-Paper) | IEEE-style paper detailing methodology, FAR minimization & prototype benchmarks |
+| [2-Min Demo Video Script](Demo-Video-Script) | 16:9 Full HD storyboard, OBS/CapCut guide & timed voice-over narration |
 | [Deployment & Testing](Deployment-and-Testing) | Local dev, Docker Compose, Vercel, Cloud Run, Pytest, Vitest & Playwright |
 
 ## Python Environment (`pip`) Setup
